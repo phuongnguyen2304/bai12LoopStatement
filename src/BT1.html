@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        table{
+            border-collapse: collapse;
+        }
+        td{
+            border: 1px solid #999;
+            width: 110px;
+            height: 50px;
+            text-align: center;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+<div id="bang"></div>
+<script>
+    let table = "<table>";
+    for (let i = 1; i <= 10; i++){
+        table += "<tr>";
+        // tạo các cột
+        for (let j = 1; j <= 10; j++){
+            table += "<td>" + j + "*" + i + "=" + (i * j) + "</td>";
+        }
+        table += "</tr>"
+    }
+    table += "</table>";
+    document.getElementById("bang").innerHTML = table;
+</script>
+</body>
+</html>
